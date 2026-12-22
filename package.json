@@ -1,0 +1,14 @@
+{
+  "name": "claude-web-studio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Claude Code agents, skills and QA scripts of a small web and content studio",
+  "license": "MIT",
+  "scripts": { "test": "node --test test/tools.test.js" },
+  "engines": { "node": ">=22.19" },
+  "dependencies": {
+    "@axe-core/playwright": "^4.13.0",
+    "lighthouse": "^13.5.0",
+    "playwright-core": "^1.63.0"
+  }
+}

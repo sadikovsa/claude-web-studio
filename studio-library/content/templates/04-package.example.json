@@ -1,0 +1,28 @@
+{
+  "gameName": "MyGame",
+  "language": "ru",
+  "videoId": "001-diplomat",
+  "youtube": {
+    "title": "Дипломат снова всё испортил 🙃 #MyGame",
+    "description": "Генерал просил мир. Дипломат принёс три войны.\n\n«Моя игра» — комедийная стратегия. Новые серии каждую неделю: подпишись, чтобы не пропустить.\n\n#MyGame #indiegame #strategy",
+    "tags": ["MyGame", "«Моя игра»", "инди игра", "стратегия", "indie game", "strategy game"],
+    "categoryId": 20,
+    "defaultLanguage": "ru",
+    "privacyStatus": "private",
+    "publishAt": null,
+    "containsSyntheticMedia": false,
+    "hasPaidProductPlacement": false,
+    "selfDeclaredMadeForKids": false,
+    "notifySubscribers": true,
+    "pinnedComment": "Кого отправим на переговоры в следующий раз? 👇",
+    "relatedVideo": "ID сборника серии или трейлера"
+  },
+  "instagram": {
+    "caption": "Генерал просил мир. Дипломат принёс три войны 🙃\n«Моя игра» — комедийная стратегия. Подписывайся на новые серии.\n#MyGame #indiegame #strategygame #gamedev #инди",
+    "coverText": "ДИПЛОМАТ НЕ ВИНОВАТ",
+    "shareToFeed": true,
+    "isAiGenerated": false,
+    "collaborators": [],
+    "trial": false
+  }
+}
